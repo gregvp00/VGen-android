@@ -1,52 +1,96 @@
-# VGen Android Client (Expo + TypeScript)
+<div align="center">
 
-Unofficial personal Android client for [vgen.co](https://vgen.co/), built with **React Native (Expo SDK 58 + TypeScript + `StyleSheet`)** and a **strictly isolated, UI-independent data/scraping package** (`@vgen/sdk`).
+<img src="apps/mobile/assets/vgen-title-logo.png" width="220" alt="VGen Android" />
 
-## Architecture & Isolation
+# VGen Android
+
+**An unofficial, open-source Android client for [vgen.co](https://vgen.co/)**
+
+Browse commissions, digital shop items, and Artists+ galleries natively on Android — with autoplaying `.webm`/`.mp4` previews, synced Saved Lists, real-time notifications, and Stream Chat DMs powered by a UI-independent TypeScript SDK.
+
+[![Release](https://img.shields.io/github/v/release/gregvp00/VGen-android?style=flat-square&label=release&color=4C8BF5)](https://github.com/gregvp00/VGen-android/releases/latest)
+[![Stars](https://img.shields.io/github/stars/gregvp00/VGen-android?style=flat-square&logo=github&color=4C8BF5)](https://github.com/gregvp00/VGen-android/stargazers)
+[![Platform](https://img.shields.io/badge/platform-Android%207.0+-3DDC84?style=flat-square&logo=android&logoColor=white)](#build)
+[![Expo](https://img.shields.io/badge/Expo-SDK%2058-000020?style=flat-square&logo=expo&logoColor=white)](https://expo.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+
+[Download Latest](https://github.com/gregvp00/VGen-android/releases/latest) · [Features](#features) · [Tech Stack](#tech-stack) · [Architecture](#architecture) · [Build](#build) · [FAQ](#faq)
+
+</div>
+
+***
+
+> **Unofficial & Free.** This is an independent, personal open-source client for [vgen.co](https://vgen.co/) and is not affiliated with or endorsed by VGen.
+
+## Features
+
+- **Explore, Services & Shop** — Browse commissions (`16:9` previews with dominant-color backdrop), digital shop products (`1:1` thumbnails, ratings, sale prices, license tiers), collapsible terms/reviews, and full-width media galleries
+- **Artists+ Masonry Gallery** — Uncropped masonry showcase feed for discovering human artists
+- **Autoplaying Video Previews** — Pooled, viewability-gated `.webm` / `.mp4` playback across feeds, thumbnails, and product carousels
+- **Synced VGen Saved Lists** — Create, edit, and organize bookmarks into your VGen public and private lists
+- **Messages & Notifications** — Stream Chat DMs with emojis, reactions, replies, pins, file/photo attachments, archive/report/block, plus unread notification badge and full-width media alerts
+- **Hardened & Isolated** — Scoped HTTPS-only auth transport, hardened login WebView (no autologin), R8 release minification, and a pure-TS `@vgen/sdk` decoupled from React Native
+
+## Tech Stack
+
+| Category | Choice |
+| --- | --- |
+| Language | TypeScript |
+| Framework | React Native (Expo SDK 58 + Expo Router) |
+| Styling | React Native `StyleSheet` |
+| Data & Cache | TanStack Query + `@vgen/sdk` (Zod + `node-html-parser`) |
+| Media & Lists | `expo-image`, `expo-video`, FlashList v2 |
+| Auth & Storage | `react-native-webview`, `expo-secure-store`, `expo-web-browser` |
+
+## Architecture
 
 ```text
-vgen-android/
-├── packages/vgen-sdk/   # Pure TypeScript scraping & api.vgen.co client (ZERO React/Expo deps)
-└── apps/mobile/         # Expo Router Android UI (imports ONLY from `@vgen/sdk`)
+VGen-android/
+├── packages/vgen-sdk/   # Pure TypeScript VGen & Stream Chat SDK (zero React/Expo deps)
+└── apps/mobile/         # Expo Router Android app (imports only from @vgen/sdk)
 ```
 
-- **`packages/vgen-sdk`** runs identically in **Android Hermes** and **Node.js (Vitest)** with zero DOM, Node core, or React Native dependencies.
-- All `api.vgen.co` JSON endpoints, Next.js App Router RSC Flight parsers (`self.__next_f.push`), Slate rich-text extraction, currency conversion, rate limiting, and error classification (`BotChallengeError`, `ParseDriftError`, `RateLimitError`) live behind the `createVGenClient()` seam.
-- **`apps/mobile`** injects `ReactNativeHttpTransport` at runtime and renders native Android UI using `StyleSheet`, `FlashList` v2, `expo-image`, TanStack Query, and Chrome Custom Tabs (`expo-web-browser`) for checkout/commission request/login handoff.
+## Build
 
-## Commands
+Requires **Node.js**, **pnpm**, **JDK 21**, and **Android SDK** (`minSdk 24`, `targetSdk 36`).
 
 ```bash
-# Install workspace dependencies
+git clone https://github.com/gregvp00/VGen-android.git
+cd VGen-android
 pnpm install
 
-# Typecheck & run isolated SDK unit + contract tests (no Android emulator needed)
-pnpm --filter @vgen/sdk typecheck
-pnpm --filter @vgen/sdk test
+# Typecheck & run isolated SDK tests
+pnpm typecheck
+pnpm test
 
-# Opt-in live smoke test against public api.vgen.co endpoints
-pnpm --filter @vgen/sdk test:live
-
-# Typecheck the Expo Android app
-pnpm --filter @vgen/mobile typecheck
-
-# Start Expo dev server for Android
-pnpm --filter @vgen/mobile android
-```
-
-## Building a Sideloadable Android APK
-
-### Option A — Local Gradle Build (requires Android SDK + JDK 17)
-```bash
-cd apps/mobile
-npx expo prebuild --platform android
-cd android
-./gradlew assembleRelease
+# Build a standalone arm64-v8a release APK
+cd apps/mobile/android
+./gradlew :app:assembleRelease -PreactNativeArchitectures=arm64-v8a
 # Output: apps/mobile/android/app/build/outputs/apk/release/app-release.apk
 ```
 
-### Option B — EAS Cloud / Local Build
-```bash
-cd apps/mobile
-npx eas build --platform android --profile preview
-```
+## FAQ
+
+<details>
+<summary><b>Is this an official VGen app?</b></summary>
+
+No. This is an unofficial personal sideloadable Android client built for convenience and learning. Checkout and commission requests hand off to the official VGen web flow.
+
+</details>
+
+<details>
+<summary><b>How does login work?</b></summary>
+
+Sign-in happens directly against `https://vgen.co` inside a restricted HTTPS-only WebView. Session credentials are stored locally in Android `SecureStore` and are only sent to `vgen.co` / `api.vgen.co`.
+
+</details>
+
+## Disclaimer
+
+This project is for personal use and technical exploration only. All artwork, listings, and trademarks belong to their respective creators and VGen. Use at your own responsibility.
+
+## Contributors
+
+<a href="https://github.com/gregvp00/VGen-android/graphs/contributors">
+  <img alt="contributors" src="https://contrib.rocks/image?repo=gregvp00/VGen-android" />
+</a>

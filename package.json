@@ -1,0 +1,19 @@
+{
+  "name": "vgen-android-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "sdk:test": "pnpm --filter @vgen/sdk test",
+    "sdk:test:live": "pnpm --filter @vgen/sdk test:live",
+    "sdk:typecheck": "pnpm --filter @vgen/sdk typecheck",
+    "mobile:start": "pnpm --filter @vgen/mobile start",
+    "mobile:android": "pnpm --filter @vgen/mobile android",
+    "mobile:typecheck": "pnpm --filter @vgen/mobile typecheck",
+    "mobile:lint": "pnpm --filter @vgen/mobile lint",
+    "typecheck": "pnpm sdk:typecheck && pnpm mobile:typecheck",
+    "test": "pnpm sdk:test"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3"
+  }
+}

@@ -258,7 +258,7 @@ export default function MenuScreen() {
         </View>
 
         <Text style={[styles.footerNote, { color: palette.textMuted }]}>
-          VGen Android v0.1.0 · GNU AGPL-3.0-or-later · © 2026 gregvp00
+          VGen Android v0.1.1 · GNU AGPL-3.0-or-later · © 2026 gregvp00
         </Text>
       </ScrollView>
     </SafeAreaView>

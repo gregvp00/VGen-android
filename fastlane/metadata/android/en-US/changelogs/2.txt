@@ -1,0 +1,6 @@
+0.1.1 (F-Droid FOSS Release Preparation):
+- Switched Android application ID to io.github.gregvp00.vgen
+- Licensed under GNU AGPL-3.0-or-later (Copyright 2026 gregvp00)
+- Added in-app Open Source & License legal notices in Menu
+- Disabled Google dependency metadata block (dependenciesInfo) for F-Droid compatibility
+- Added Fastlane metadata and screenshots

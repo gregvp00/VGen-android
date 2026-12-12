@@ -1,4 +1,4 @@
-package com.personal.vgenclient
+package io.github.gregvp00.vgen
 
 import android.app.Application
 import android.content.res.Configuration

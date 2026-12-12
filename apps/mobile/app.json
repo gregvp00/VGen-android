@@ -2,7 +2,7 @@
   "expo": {
     "name": "VGen",
     "slug": "vgen-android",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "scheme": "vgenapp",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -11,7 +11,7 @@
       "backgroundColor": "#14151F"
     },
     "android": {
-      "package": "com.personal.vgenclient",
+      "package": "io.github.gregvp00.vgen",
       "adaptiveIcon": {
         "backgroundColor": "#14151F",
         "foregroundImage": "./assets/android-icon-foreground.png",

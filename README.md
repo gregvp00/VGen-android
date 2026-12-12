@@ -14,13 +14,22 @@ Browse commissions, digital shop items, and Artists+ galleries natively on Andro
 [![Expo](https://img.shields.io/badge/Expo-SDK%2058-000020?style=flat-square&logo=expo&logoColor=white)](https://expo.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
-[Download Latest](https://github.com/gregvp00/VGen-android/releases/latest) · [Features](#features) · [Tech Stack](#tech-stack) · [Architecture](#architecture) · [Build](#build) · [FAQ](#faq)
+[Download Latest](https://github.com/gregvp00/VGen-android/releases/latest) · [Screenshots](#screenshots) · [Features](#features) · [Tech Stack](#tech-stack) · [Architecture](#architecture) · [Build](#build) · [FAQ](#faq)
 
 </div>
 
 ***
 
 > **Unofficial & Free.** This is an independent, personal open-source client for [vgen.co](https://vgen.co/) and is not affiliated with or endorsed by VGen.
+
+## Screenshots
+
+| <br /> | <br /> | <br /> |
+| :---: | :---: | :---: |
+| ![Explore](docs/screenshots/explore.jpg) | ![Services](docs/screenshots/services.jpg) | ![Digital Shop](docs/screenshots/shop.jpg) |
+| Explore | Commission Services | Digital Shop |
+| ![Artists+](docs/screenshots/artists.jpg) | ![Service Detail](docs/screenshots/service-detail.jpg) | ![Artist Profile](docs/screenshots/artist-profile.jpg) |
+| Artists+ Masonry | Service Detail & Licenses | Artist Profile |
 
 ## Features
 

@@ -2,6 +2,8 @@
   "name": "@vgen/sdk",
   "version": "0.1.0",
   "private": true,
+  "license": "AGPL-3.0-or-later",
+  "author": "gregvp00",
   "description": "UI-independent TypeScript scraping and endpoint client for vgen.co",
   "main": "./src/index.ts",
   "types": "./src/index.ts",

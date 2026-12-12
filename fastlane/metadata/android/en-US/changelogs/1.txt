@@ -1,0 +1,5 @@
+Initial 0.1.0 release:
+- Explore, Commission Services, Digital Shop, and Artists+ Masonry gallery
+- Autoplaying .webm/.mp4 previews and dominant-color backdrops
+- Synced VGen Saved Lists, notifications, and Stream Chat DMs
+- Security hardening and GNU AGPL-3.0-or-later FOSS licensing

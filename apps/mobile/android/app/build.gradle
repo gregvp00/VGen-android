@@ -130,6 +130,11 @@ android {
     androidResources {
         ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:!CVS:!thumbs.db:!picasa.ini:!*~'
     }
+    dependenciesInfo {
+        // Disables Google-encrypted dependency metadata block for F-Droid/reproducible FOSS builds
+        includeInApk = false
+        includeInBundle = false
+    }
 }
 
 // Apply static values from `gradle.properties` to the `android.packagingOptions`

@@ -2,6 +2,12 @@
   "name": "vgen-android-monorepo",
   "version": "0.1.0",
   "private": true,
+  "license": "AGPL-3.0-or-later",
+  "author": "gregvp00",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gregvp00/VGen-android.git"
+  },
   "scripts": {
     "sdk:test": "pnpm --filter @vgen/sdk test",
     "sdk:test:live": "pnpm --filter @vgen/sdk test:live",

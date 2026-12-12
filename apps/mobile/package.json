@@ -3,6 +3,8 @@
   "version": "0.1.0",
   "main": "expo-router/entry",
   "private": true,
+  "license": "AGPL-3.0-or-later",
+  "author": "gregvp00",
   "scripts": {
     "start": "expo start",
     "android": "expo run:android",

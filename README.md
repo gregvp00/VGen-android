@@ -10,17 +10,18 @@ Browse commissions, digital shop items, and Artists+ galleries natively on Andro
 
 [![Release](https://img.shields.io/github/v/release/gregvp00/VGen-android?style=flat-square&label=release&color=4C8BF5)](https://github.com/gregvp00/VGen-android/releases/latest)
 [![Stars](https://img.shields.io/github/stars/gregvp00/VGen-android?style=flat-square&logo=github&color=4C8BF5)](https://github.com/gregvp00/VGen-android/stargazers)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-blue?style=flat-square)](./LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Android%207.0+-3DDC84?style=flat-square&logo=android&logoColor=white)](#build)
 [![Expo](https://img.shields.io/badge/Expo-SDK%2058-000020?style=flat-square&logo=expo&logoColor=white)](https://expo.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
-[Download Latest](https://github.com/gregvp00/VGen-android/releases/latest) · [Screenshots](#screenshots) · [Features](#features) · [Tech Stack](#tech-stack) · [Architecture](#architecture) · [Build](#build) · [FAQ](#faq)
+[Download Latest](https://github.com/gregvp00/VGen-android/releases/latest) · [Screenshots](#screenshots) · [Features](#features) · [Tech Stack](#tech-stack) · [Build](#build) · [License](#license)
 
 </div>
 
 ***
 
-> **Unofficial & Free.** This is an independent, personal open-source client for [vgen.co](https://vgen.co/) and is not affiliated with or endorsed by VGen.
+> **Free & Open Source (GNU AGPL-3.0-or-later).** This is an unofficial Android client for [vgen.co](https://vgen.co/), not affiliated with or endorsed by VGen. Any modified redistribution or network-hosted derivative must remain open source under AGPL-3.0.
 
 ## Screenshots
 
@@ -97,6 +98,14 @@ Sign-in happens directly against `https://vgen.co` inside a restricted HTTPS-onl
 ## Disclaimer
 
 This project is for personal use and technical exploration only. All artwork, listings, and trademarks belong to their respective creators and VGen. Use at your own responsibility.
+
+## License
+
+Copyright (C) 2026 **gregvp00**
+
+This project is licensed under the **[GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)](https://www.gnu.org/licenses/agpl-3.0.html)** — an FSF/OSI-approved FOSS license compatible with F-Droid. See [LICENSE](./LICENSE) for the full text.
+
+Bundled third-party dependencies retain their respective open-source licenses (MIT, ISC, BSD, Apache-2.0, and OFL-1.1 for the Pixelify Sans font).
 
 ## Contributors
 

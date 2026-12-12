@@ -1,0 +1,11 @@
+Unofficial, free, and open-source Android client for vgen.co.
+
+Features:
+- Explore commissions, digital shop items, and uncropped Artists+ masonry galleries
+- Autoplaying .webm and .mp4 video previews across feeds and product carousels
+- Full-width service and product previews with ratings, sale prices, license tiers, and collapsible terms and reviews
+- Synced VGen public and private Saved Lists
+- Real-time unread notifications and Stream Chat direct messages (emojis, reactions, replies, pins, file and photo attachments, archive, report, and block)
+- Interactive HTTPS-only WebView sign-in with local SecureStore credentials (no trackers, no analytics)
+
+Licensed under GNU AGPL-3.0-or-later. Not affiliated with or endorsed by VGen.

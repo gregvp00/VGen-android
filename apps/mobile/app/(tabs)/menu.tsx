@@ -218,8 +218,47 @@ export default function MenuScreen() {
           ))}
         </View>
 
+        {/* Open Source & License (AGPL-3.0 Appropriate Legal Notices) */}
+        <View style={[styles.card, { backgroundColor: palette.surface, borderColor: palette.border }]}>
+          <Text style={[styles.cardTitle, { color: palette.text }]}>Open Source & License</Text>
+          <Text style={[styles.cardSubtitle, { color: palette.textMuted }]}>
+            Copyright © 2026 gregvp00. Free and open-source software provided without warranty
+            under GNU AGPL-3.0-or-later.
+          </Text>
+          <Pressable
+            onPress={() => openInVGenBrowser('https://github.com/gregvp00/VGen-android')}
+            style={[styles.linkRow, { borderTopColor: palette.border }]}
+          >
+            <Ionicons name="logo-github" size={22} color={palette.accent} />
+            <View style={{ flex: 1 }}>
+              <Text style={[styles.linkTitle, { color: palette.text }]}>Source Code</Text>
+              <Text style={[styles.linkSub, { color: palette.textMuted }]}>
+                github.com/gregvp00/VGen-android
+              </Text>
+            </View>
+            <Ionicons name="open-outline" size={16} color={palette.textMuted} />
+          </Pressable>
+          <Pressable
+            onPress={() =>
+              openInVGenBrowser('https://github.com/gregvp00/VGen-android/blob/main/LICENSE')
+            }
+            style={[styles.linkRow, { borderTopColor: palette.border }]}
+          >
+            <Ionicons name="scale-outline" size={22} color={palette.accent} />
+            <View style={{ flex: 1 }}>
+              <Text style={[styles.linkTitle, { color: palette.text }]}>
+                GNU AGPL-3.0-or-later
+              </Text>
+              <Text style={[styles.linkSub, { color: palette.textMuted }]}>
+                View full FOSS license text
+              </Text>
+            </View>
+            <Ionicons name="open-outline" size={16} color={palette.textMuted} />
+          </Pressable>
+        </View>
+
         <Text style={[styles.footerNote, { color: palette.textMuted }]}>
-          Personal unofficial Android client for vgen.co · Powered by isolated @vgen/sdk
+          VGen Android v0.1.0 · GNU AGPL-3.0-or-later · © 2026 gregvp00
         </Text>
       </ScrollView>
     </SafeAreaView>

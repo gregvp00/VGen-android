@@ -13,7 +13,7 @@
     "android": {
       "package": "io.github.gregvp00.vgen",
       "adaptiveIcon": {
-        "backgroundColor": "#14151F",
+        "backgroundColor": "#1F0A4E",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"

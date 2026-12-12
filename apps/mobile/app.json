@@ -2,7 +2,7 @@
   "expo": {
     "name": "VGen",
     "slug": "vgen-android",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "scheme": "vgenapp",
     "orientation": "portrait",
     "icon": "./assets/icon.png",

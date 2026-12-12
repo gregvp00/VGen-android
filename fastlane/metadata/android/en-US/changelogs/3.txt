@@ -1,0 +1,2 @@
+0.1.2:
+- Added optimized high-resolution custom app icon across all Android densities (adaptive foreground/background/monochrome), Expo assets, and F-Droid metadata
